@@ -1,0 +1,3 @@
+Powershell
+cd C:\xampp\htdocs\DSE_6100_Project_2\Project2\backend
+npm run create-admin -- emeka@client.com "1234" Emeka Client

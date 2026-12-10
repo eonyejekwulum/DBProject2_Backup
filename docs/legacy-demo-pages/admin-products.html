@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anna's Flooring Services</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+<strong>Anna's Flooring Services</strong>
+<span>Administrator - Anna Johnson</span>
+</header>
+<div class="layout">
+<aside class="sidebar"><h3>ADMINISTRATION</h3>
+<a href="admin-dashboard.html">Dashboard</a>
+<a href="admin-clients.html">Clients</a>
+<a href="admin-products.html">Products</a>
+<a href="admin-requests.html">Requests</a>
+<a href="admin-quotes.html">Quotes</a>
+<a href="admin-orders.html">Orders</a>
+<a href="admin-invoices.html">Invoices</a>
+<a href="admin-disputes.html">Disputes</a>
+<a href="index.html">Home</a></aside>
+<main><h1>Product Management</h1>
+<div class="card">
+<p>Product changes require the administrator API key configured on the server.</p>
+<form id="productForm">
+<label>Product Name</label><input id="pName" required>
+<label>SKU</label><input id="pSku">
+<label>Category</label><select id="pCategory" required></select>
+<label>Brand</label><input id="pBrand">
+<label>Color</label><input id="pColor">
+<label>Unit Price (USD)</label><input id="pPrice" type="number" min="0" step=".01" required>
+<label>Pricing Unit</label><select id="pUnit"><option value="sq_ft">Square Foot</option><option value="box">Box</option><option value="piece">Piece</option></select>
+<label>Coverage per Box</label><input id="pCoverage" type="number" min="0" step=".01">
+<label>Initial Quantity</label><input id="pQuantity" type="number" min="0" step=".01" value="0">
+<label>Description</label><textarea id="pDescription"></textarea>
+<button type="submit">Save Product</button>
+</form><p id="adminStatus" role="status"></p>
+</div>
+<div class="card"><h2>Current products</h2><div id="adminProductList">Loading…</div></div>
+</main>
+</div>
+<footer class="footer">Anna's Flooring Services</footer>
+<script src="js/app.js"></script>\n<script src="js/admin-products.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anna's Flooring Services</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+<strong>Anna's Flooring Services</strong>
+<span>Administrator - Anna Johnson</span>
+</header>
+<div class="layout">
+<aside class="sidebar"><h3>ADMINISTRATION</h3>
+<a href="admin-dashboard.html">Dashboard</a>
+<a href="admin-clients.html">Clients</a>
+<a href="admin-products.html">Products</a>
+<a href="admin-requests.html">Requests</a>
+<a href="admin-quotes.html">Quotes</a>
+<a href="admin-orders.html">Orders</a>
+<a href="admin-invoices.html">Invoices</a>
+<a href="admin-disputes.html">Disputes</a>
+<a href="index.html">Home</a></aside>
+<main><h1>Quote Creation</h1>
+<div class="card">
+<form data-demo-form>
+<label>Request ID</label><input required>
+<label>Floor Area</label><input id="area" type="number" value="500">
+<label>Waste Percentage</label><select id="waste"><option>5</option><option selected>10</option><option>15</option></select>
+<label>Price per Square Foot</label><input id="price" type="number" value="4">
+<label>Material Quantity</label><input id="quantity" readonly>
+<label>Installation Date</label><input type="date">
+<label>Quote Notes</label><textarea></textarea>
+<button type="button" onclick="
+let a=Number(document.querySelector('#area').value);
+let w=Number(document.querySelector('#waste').value);
+let p=Number(document.querySelector('#price').value);
+document.querySelector('#quantity').value=(a*(1+w/100)).toFixed(2);
+alert('Material cost: $'+(a*(1+w/100)*p).toFixed(2));
+">Calculate Material</button>
+<button>Save Quote</button>
+</form></div></main>
+</div>
+<footer class="footer">Anna's Flooring Services</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
